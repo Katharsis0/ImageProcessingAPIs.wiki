@@ -9,6 +9,8 @@ Posteriormente, el procesamiento de imágenes por parte del servidor consta de l
 * **Corrección de gamma**: Asigna más bits a sombras que a las luces para poder percibir mejor todos los colores en la imagen
 
 ## Diagrama de Clases
+<img width="2171" alt="DiagramUml" src="https://user-images.githubusercontent.com/51306347/193316515-ea2e789c-955b-4041-916d-ee229fb3f4da.png">
+
 
 ## Algoritmo de Paginación
 El algoritmo de paginación consiste en una fragmentación del mensaje a enviar del cliente al servidor y viceversa, considerando que existiera una limitación de ancho de banda. Se fragmentaran los mensajes en pedazos de 10kb que se enviarán uno tras otro desde el cliente o el servidor hasta el otro que sea el que esté recibiendo el mensaje. El que lo reciba guardará en una variable cada pedazo que reciba del mensaje hasta que se reciba un identificador que indique que ya se terminó de recibir el mensaje y este ya sea utilizable por el cliente o el servidor que recibió el mensaje.
